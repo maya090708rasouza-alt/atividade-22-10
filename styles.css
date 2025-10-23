@@ -1,0 +1,30 @@
+body {
+font-family: sans-serif;
+margin: 20px;
+background-color: rgb(114, 162, 211);
+}
+h1{
+    color: darkgreen;
+    text-align: center;
+}
+h2{
+    color: rgb(12, 10, 138);
+    background-color: white;
+    font-family: sans-serif;
+}
+div{
+color: orange;
+background-color: white;
+font-family: 'Times New Roman', Times, serif;
+   
+}
+.may {
+    background-color: rgb(150, 147, 147);
+    color: brown;
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    
+}
